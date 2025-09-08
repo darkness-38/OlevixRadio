@@ -4,7 +4,7 @@ header('Content-Type: audio/mpeg');
 header('Cache-Control: no-cache');
 header('Access-Control-Allow-Origin: *');
 
-$streamUrl = 'YOUR_URI';
+$streamUrl = 'YOUR .MP3 URL';
 
 $ch = curl_init($streamUrl);
 curl_setopt($ch, CURLOPT_RETURNTRANSFER, false); // true olursa memory dolabilir

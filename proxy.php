@@ -2,8 +2,8 @@
 header('Content-Type: application/json');
 header('Access-Control-Allow-Origin: *');
 
-$apiKey = 'YOUR_API_KEY';
-$baseUrl = 'https://YOUR_URI/api';
+$apiKey = 'YOUR API';
+$baseUrl = 'YOUR URI/api';
 
 function fetchAPI($url, $apiKey){
     $ch = curl_init($url);

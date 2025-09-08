@@ -2,8 +2,8 @@
 header('Content-Type: application/json');
 header('Access-Control-Allow-Origin: *');
 
-$apiUrl = 'YOUR_URI';
-$apiKey = 'YOUR_API_KEY';
+$apiUrl = 'YOUR /API/NOWPLAYING URL';
+$apiKey = 'YOUR API KEY';
 
 $ch = curl_init($apiUrl);
 curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
