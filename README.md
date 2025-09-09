@@ -13,17 +13,32 @@ OlevixRadio is a web application designed to provide an engaging and accessible 
 *   **Interactive Elements:** Engaging user interface elements enhance the listening experience, such as live track updates and social sharing options.
 *   **Azuracast Integration:** Seamless integration with Azuracast for managing radio streams, station metadata, and playlists. This allows for dynamic updates and real-time information display.
 *   **Live Streaming:** Provides low-latency live audio streaming, ensuring minimal delay between the broadcast and the listener.
-*   **User-Friendly Interface:** Easy navigation and intuitive controls for selecting and listening to radio stations.
+*   **User-Friendly Interface:** Easy navigation and intuitive controls for listening to radio stations.
 
 ## Installation/Setup
 
 To set up OlevixRadio for development or deployment, follow these steps:
 
 1.  **Prerequisites:**
-    *   Node.js and npm (or yarn) installed on your machine.  (>= 16.0)
+    *   Node.js and npm installed on your machine.  (>= 16.0)
     *   An instance of Azuracast set up and running, with at least one radio station configured.
     > *   Ensure your Azuracast instance is accessible via a URL (e.g., `https://radio.example.com`).
 
 2.  **Clone the repository:**
+    *   Clone the repo in your designated folder using "git clone https://github.com/darkness-38/OlevixRadio"
 
-    
+3.  **Enter your information:**
+    *   Fill in proxy files with your credenticals you got from AzuraCast. (Like your API or URI)
+
+## Starting
+
+To start the project, follow these steps:
+
+1.  **AzuraCast**
+    *   Be sure that you have an AzuraCast radio station up and running.
+  
+2.  **Tunnelling**
+    *   If you are going to open this project to the internet, you will need to tunnel port 80 using any tunnelling software, if you are not going to publish this to the internet, you can skip this step and use "localhost:80" link for proxy files.
+
+3.  **Launching**
+    *   To launch the project, simply open the html file after you filled the proxy files with your info.
